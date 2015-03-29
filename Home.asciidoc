@@ -1,1 +1,2 @@
 Welcome to the mormo wiki!
+https://www.google.ru[https://www.google.ru]
